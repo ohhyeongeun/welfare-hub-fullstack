@@ -1,0 +1,29 @@
+{
+  "collectedAt": "2026-11-27 09:29:11 KST",
+  "policyLoan": {
+    "asOf": "2025-12-31",
+    "source": {
+      "name": "중소벤처기업진흥공단_정책자금(창업기반지원(일반)) 지원 현황_20251231",
+      "provider": "중소벤처기업진흥공단 · 공공데이터포털",
+      "url": "https://www.data.go.kr/data/15120231/fileData.do"
+    },
+    "nationalCount": null,
+    "nationalAmountM": null,
+    "chungbukCount": null,
+    "chungbukAmountM": null,
+    "chungbukSamples": []
+  },
+  "budgetAllocations": {
+    "asOf": null,
+    "source": null,
+    "items": []
+  },
+  "seNotices": {
+    "asOf": "2026-11-27",
+    "source": {
+      "name": "한국사회적기업진흥원 · 사회적기업포털 공지사항",
+      "url": "https://www.seis.or.kr/"
+    },
+    "items": []
+  }
+}

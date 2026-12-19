@@ -1,0 +1,28 @@
+# Rust build artifacts
+target/
+**/*.rs.bk
+*.rlib
+*.rmeta
+*.d
+*.pdb
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Frontend / Node
+node_modules/
+dist/
+
+# Runtime database & generated reports
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/reports/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
